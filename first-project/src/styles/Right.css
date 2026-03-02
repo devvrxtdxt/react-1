@@ -1,0 +1,254 @@
+.latest-popular-news-container {
+    display: flex;
+    position: relative;
+    }
+    .latest-popular-news-container .controls-container {
+    position: relative;
+    width: 100%;
+    display: flex;
+    background: #FFFFFF;
+    border: 1px solid #E9E9E9;
+    box-shadow: 1px 1px 4px rgb(0 0 0 / 7%);
+    border-radius: 28px;
+    margin-bottom: 16px;
+    padding: 1px;
+    }
+    .latest-popular-news-container .controls-container .news-switcher {
+    width: 100%;
+    cursor: pointer;
+    border: none;
+    text-align: center;
+    padding: 8px 12px;
+    border-radius: 28px;
+    background: #FFFFFF;
+    color: #474747;
+    }
+    .latest-popular-news-container .controls-container .news-switcher * {
+    margin: 0;
+    padding: 0;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 21px;
+    }
+    .latest-popular-news-container .controls-container .news-switcher.active {
+    background: #8AAAE5;
+    color: #fff;
+    }
+    .latest-popular-news-container .content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    }
+    .latest-popular-news-container .content .news-items {
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    }
+    .latest-popular-news-container .content .news-items .news-item {
+    width: 100%;
+    text-decoration: none;
+    display: flex;
+    gap: 12px;
+    min-height: 54px;
+    }
+    .latest-popular-news-container .content .news-items .news-item .news-sequence {
+    min-width: 15px;
+    text-align: center;
+    color: #8AAAE5;
+    font-size: 24px;
+    line-height: 33px;
+    }
+    .latest-popular-news-container .content .news-items .news-item .news-content {
+    width: 100%;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #E9E9E9;
+    }
+    .latest-popular-news-container .content .news-items .news-item .news-title {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    /* -webkit-line-clamp: 3; */
+    -webkit-box-orient: vertical;
+    font-weight: 400;
+    color: #2D2D2D;
+    font-size: 12px;
+    line-height: 18px;
+    }
+    .latest-popular-news-container .content .news-items .news-item:last-child .news-content {
+    padding-bottom: 0;
+    border-bottom: none;
+    }
+    .latest-popular-news-container .content .news-items .news-item .news-title:hover {
+    color: #8AAAE5;
+    }.icc-ranking-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    }
+    .icc-ranking-container .primary-control-tabs {
+    position: relative;
+    width: 100%;
+    display: flex;
+    background: #FFFFFF;
+    border: 1px solid #E9E9E9;
+    box-shadow: 1px 1px 4px rgb(0 0 0 / 7%);
+    border-radius: 28px;
+    padding: 1px;
+    }
+    .icc-ranking-container .primary-control-tabs .primary-tab-switcher {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    cursor: pointer;
+    border: none;
+    text-align: center;
+    padding: 8px 12px;
+    border-radius: 28px;
+    background: #FFFFFF;
+    color: #474747;
+    }
+    .icc-ranking-container .primary-control-tabs .primary-tab-switcher * {
+    margin: 0;
+    padding: 0;
+    font-size: 12px;
+    line-height: 18px;
+    white-space: nowrap;
+    }
+    .icc-ranking-container .primary-control-tabs .primary-tab-switcher-wrapper {
+    display: flex;
+    gap: 5px;
+    flex: 1;
+    }
+    .icc-ranking-container .primary-control-tabs .primary-tab-switcher-wrapper input[type="radio"] {
+    display: none;
+    }
+    .icc-ranking-container .primary-control-tabs .primary-tab-switcher-wrapper input[type="radio"]:checked+.primary-tab-switcher {
+    background: #8AAAE5;
+    color: #fff;
+    }
+    .icc-ranking-container .secondary-control-tabs {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5px 0 10px;
+    }
+    .icc-ranking-container .secondary-control-tabs .secondary-tab-switcher {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    cursor: pointer;
+    border-bottom: 2px solid #E9E9E9;
+    text-align: center;
+    padding: 8px 12px;
+    background: #FFFFFF;
+    color: #474747;
+    }
+    .icc-ranking-container .secondary-control-tabs .secondary-tab-switcher * {
+    margin: 0;
+    padding: 0;
+    font-size: 12px;
+    line-height: 18px;
+    white-space: nowrap;
+    }
+    .icc-ranking-container .secondary-tab-switcher-wrapper {
+    display: flex;
+    gap: 5px;
+    flex: 1;
+    }
+    .icc-ranking-container .secondary-tab-switcher-wrapper input[type="radio"] {
+    display: none;
+    }
+    .icc-ranking-container .secondary-tab-switcher-wrapper input[type="radio"]:checked+.secondary-tab-switcher {
+    color:#8AAAE5;
+    border-bottom-color: #8AAAE5;
+    }
+    .icc-ranking-container .ranking-content-wrapper {
+    display: flex;
+    width: 100%;
+    }
+    .icc-ranking-container .ranking-content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    }
+    .icc-ranking-container .ranking-content .ranking-item,
+    .icc-ranking-container .ranking-content .ranking-item-header {
+    display: flex;
+    align-items: center;
+    }
+    .icc-ranking-container .ranking-content .ranking-item .player-team-rank,
+    .icc-ranking-container .ranking-content .ranking-item-header .player-team-rank {
+    display: flex;
+    justify-content: center;
+    width: 50px;
+    }
+    .icc-ranking-container .ranking-content .ranking-item .player-team-rating,
+    .icc-ranking-container .ranking-content .ranking-item-header .player-team-rating {
+    display: flex;
+    justify-content: flex-end;
+    width: 50px;
+    }
+    .icc-ranking-container .ranking-content .ranking-item .player-team-info,
+    .icc-ranking-container .ranking-content .ranking-item-header .player-team-kind {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex: 1;
+    padding-left: 10px;
+    }
+    .icc-ranking-container .ranking-content .ranking-item-header * {
+    color: #474747;
+    font-size: 12px;
+    line-height: 18px;
+    }
+    .icc-ranking-container .ranking-content .ranking-item {
+    padding: 8px 0;
+    border-bottom: 1px solid #E9E9E9;
+    }
+    .icc-ranking-container .ranking-content .ranking-item.team {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    }
+    .icc-ranking-container .ranking-content .ranking-item:last-child {
+    border-bottom-color: transparent;
+    }
+    .icc-ranking-container .ranking-content .ranking-item .player-team-rank,
+    .icc-ranking-container .ranking-content .ranking-item .player-team-rating {
+    font-size: 14px;
+    line-height: 18px;
+    }
+    .icc-ranking-container .ranking-content .ranking-item .player-team-rating {
+    color: #666666;
+    }
+    .icc-ranking-container .ranking-content .ranking-item .player-team-thumb img {
+    display: flex;
+    width: 35px;
+    height: 35px;
+    object-fit: cover;
+    object-position: top;
+    }
+    .icc-ranking-container .ranking-content .ranking-item.team .player-team-thumb img {
+    width: 35px;
+    height: 25px;
+    }
+    .icc-ranking-container .ranking-content .ranking-item.player .player-team-thumb img {
+    border-radius: 50%;
+    }
+    .icc-ranking-container .ranking-content .ranking-item .player-team-name {
+    display: flex;
+    flex-direction: column;
+    }
+    .icc-ranking-container .ranking-content .ranking-item .player-team-name * {
+    white-space: nowrap;
+    text-decoration: none;
+    font-size: 12px;
+    line-height: 18px;
+    color: #474747;
+    }
+    .icc-ranking-container .ranking-content .ranking-item a.player-team-name-primary {
+    color: #0B65F0;
+    }
+    .icc-ranking-container .ranking-content .ranking-item .player-team-name-secondary {
+    color: #999999;
+    }

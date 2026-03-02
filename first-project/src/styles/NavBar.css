@@ -1,0 +1,32 @@
+.NavBar {
+    display: flex;
+}
+.navbar-brand{
+color:rgb(0, 0, 0) ;
+}
+.dropdown-toggle{
+    color: rgb(0, 0, 0);
+}
+.btn::after{
+    color: #540a0a;
+}
+.btn:hover{
+    color: rgb(0, 0, 0);
+    background-color: #c4dfe6;
+    border-color: #00abfc;
+}
+.nav-link {
+    color: white;
+}
+.dropdown-item{
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+}
+.btn{
+    color: rgb(148, 148, 152);
+}
+.btn.outline{
+    color: rgb(148, 148, 152);
+}
+/* .container-fluid{ */
+/* } */

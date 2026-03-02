@@ -1,0 +1,407 @@
+.Left {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    overflow: clip;
+  }
+  .section {
+    display: block;
+  }
+  .panel {
+    --borderColor: #E9E9E9;
+    --xSpacingHeader: var(--panelXSpacingHeader);
+    --ySpacingHeader: var(--panelYSpacingHeader);
+    --xSpacingBody: var(--panelXSpacingBody);
+    --ySpacingBody: var(--panelYSpacingBody);
+    --xSpacingFooter: var(--panelXSpacingFooter);
+    --ySpacingFooter: var(--panelYSpacingFooter);
+    width: 100%;
+    background: #FFFFFF;
+    border: 1px solid var(--borderColor);
+    overflow: clip;
+}
+.panel .panel-body.no-padding-d {
+    --xSpacingBody: 0;
+    --ySpacingBody: 0;
+}
+.panel .panel-body {
+    padding: var(--ySpacingBody) var(--xSpacingBody);
+}
+.feed-items {
+    width: 100%;
+}
+.sport-feed-item-primary {
+    padding: 16px 20px 0px;
+}
+.sports-feed-item-primary-element {
+    display: block;
+    position: relative;
+    height: 186px;
+}
+.sports-feed-item-primary-element .feed-item-cta {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    z-index: 1;
+    opacity: 0;
+}
+.sports-feed-item-primary-element img {
+    width: 60%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+    object-position: top;
+    margin: 0 0 0 auto;
+    display: block;
+}
+.sports-feed-item-primary-element .sports-feed-item-element-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    justify-content: space-between;
+    padding: 20px;
+    background: linear-gradient(272.1deg, rgba(32, 37, 64, 0) 27.55%, rgba(32, 37, 64, 0.99) 56.61%, #02032E 99.26%);
+    border-radius: 8px;
+}
+.sports-primary-title {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 26px;
+    color: #FFFFFF;
+    width: 50%;
+    margin-top: 7px;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    /* -webkit-line-clamp: 3; */
+    overflow: hidden;
+}
+.sports-feed-item-element-meta .sports-feed-item-primary-modified-time {
+    color: #E9E9E9;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 20px;
+}
+.feed-item-secondary {
+    display: inline-flex;
+    width: calc(50% - 32px);
+    flex-direction: row;
+    border-bottom: 1px solid #E9E9E9;
+    margin: 0px 0 0 20px;
+    position: relative;
+    padding: 12px 0px 12px 0px;
+}
+.feed-item-secondary .sports-feed-item-secondary-element {
+    display: flex;
+    gap: 12px;
+    position: relative;
+    cursor: pointer;
+    flex: unset;
+    text-decoration: none;
+    width: 100%;
+}
+.sports-feed-item-secondary-element .feed-item-cta {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    z-index: 1;
+    opacity: 0;
+}
+.sports-feed-item-secondary-element .feed-element-img {
+    width: 84px;
+    height: 80px;
+    border-radius: 4px;
+    object-fit: cover;
+    flex-shrink: 0;
+    margin: 0 !important;
+    display: block;
+}
+.feed-item-secondary .sports-feed-item-secondary-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+.sports-feed-item-secondary-meta .sports-item-title {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 18px;
+    color: #2D2D2D;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    /* -webkit-line-clamp: 3; */
+    -webkit-box-orient: vertical;
+}
+.sports-feed-item-secondary-meta .sports-feed-item-secondary-modified-time {
+    color: #999999;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 20px;
+}
+.section-separator {
+    width: 100%;
+    margin-top: 16px;
+}
+.panel-header {
+    position: relative;
+    width: 100%;
+    padding: var(--ySpacingHeader) var(--xSpacingHeader);
+    border-bottom: 1px solid var(--borderColor);
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+.panel-header>.panel-heading {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    color: #474747;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+}
+.panel .panel-body {
+    padding: var(--ySpacingBody) var(--xSpacingBody);
+}
+
+.video-feed-container {
+    position: relative;
+    }
+    .video-feed-container .video-feed-item {
+    min-width: 220px;
+    max-width: 220px;
+    }
+    .video-feed-container .video-feed-item .thumbnail {
+    position: relative;
+    }
+    .video-feed-container .video-feed-item .thumbnail::after {
+    content: "";
+    background: url("//staticg.sportskeeda.com/skm/assets/ic-play.svg") no-repeat center;
+    background-size: cover;
+    width: 52px;
+    height: 52px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    }
+    .video-feed-container .video-feed-item .thumbnail img {
+    width: 220px;
+    height: 130px;
+    object-position: top;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+    border: 2px solid transparent;
+    }
+    .video-feed-container .video-feed-item:hover .thumbnail img {
+    border-color: #474747;
+    }
+    .video-feed-container .video-feed-item .meta-duration-container {
+    position: absolute;
+    bottom: 6px;
+    right: 6px;
+    }
+    .video-feed-container .video-feed-item .meta-duration-container .meta-duration {
+    padding: 6px;
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 6px;
+    color: #fff;
+    font-weight: 600;
+    font-size: 10px;
+    line-height: 12px;
+    }
+    .video-feed-container .video-feed-item .content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    }
+    .video-feed-container .video-feed-item .content .title {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    /* -webkit-line-clamp: 3; */
+    -webkit-box-orient: vertical;
+    color: #2d2d2d;
+    font-size: 14px;
+    line-height: 21px;
+    }
+    @media (max-width: 768px) {
+    .video-feed-container .video-feed-item .content .title {
+    font-size: 12px;
+    line-height: 18px;
+    }
+    }
+    .slider-container {
+        --controlSize: 72px;
+        --controlPositionOffset: -60px;
+        --iconPositionOffset: -15px;
+        --iconScale: 1.0;
+        position: relative;
+        width: 100%;
+        display: flex;
+        gap: 16px;
+        flex-direction: column;
+    }
+    .slider-container .slider-filters {
+        display: flex;
+        gap: 8px;
+    }
+    
+    .hidden {
+        width: 0;
+        height: 0;
+        overflow: hidden;
+        display: none !important;
+    }
+    .slider-container .slider-filters .slider-filter-switcher.active {
+        background: #8AAAE5;
+        color: #fff;
+    }
+    .slider-container .slider-filters .slider-filter-switcher {
+        cursor: pointer;
+        display: flex;
+        padding: 8px 12px;
+        border: 1px solid #E9E9E9;
+        box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.07);
+        border-radius: 28px;
+        background: #F5F5F5;
+        color: #474747;
+        font-size: 12px;
+        line-height: 17px;
+    }
+    /* body, button, input, select {
+        font-family: Poppins, -apple-system, BlinkMacSystemFont, Segoe UI, Liberation Sans, sans-serif;
+    }  */
+    .slider-container .slider-control.slider-control--left {
+        left: var(--controlPositionOffset);
+    }
+    
+    .slider-container .slider-control {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 999;
+    }
+    .hidden-view {
+        visibility: hidden;
+    }
+    .slider-container .slider-control button.slider-control-btn {
+        cursor: pointer;
+        background-color: #fff;
+        border: 1px solid #dfdfdf;
+        box-shadow: 3px 1px 10px rgba(0, 0, 0, 0.05);
+        width: var(--controlSize);
+        height: var(--controlSize);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .slider-container .slider-items {
+        width: 100%;
+        display: flex;
+        gap: 12px;
+        overflow: hidden;
+        overflow-x: auto;
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+    .slider-items .slider-item {
+        position: relative;
+        display: block;
+    }
+    .video-feed-container .video-feed-item {
+        min-width: 220px;
+        max-width: 220px;
+    }
+    .slider-items .slider-item .item-cta {
+        z-index: 99;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+    }
+    .video-feed-container .video-feed-item .thumbnail {
+        position: relative;
+    }
+    .video-feed-container .video-feed-item .meta-duration-container {
+        position: absolute;
+        bottom: 6px;
+        right: 6px;
+    }
+    .video-feed-container .video-feed-item .meta-duration-container .meta-duration {
+        padding: 6px;
+        background: rgba(0, 0, 0, 0.6);
+        border-radius: 6px;
+        color: #fff;
+        font-weight: 600;
+        font-size: 10px;
+        line-height: 12px;
+    }
+    .video-feed-container .video-feed-item .content {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+    }
+    .slider-container .slider-control.slider-control--right {
+        right: var(--controlPositionOffset);
+    }
+    .slider-container .slider-control {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 999;
+    }
+    .hidden-view {
+        visibility: hidden;
+    }
+    .slider-container .slider-control button.slider-control-btn {
+        cursor: pointer;
+        background-color: #fff;
+        border: 1px solid #dfdfdf;
+        box-shadow: 3px 1px 10px rgba(0, 0, 0, 0.05);
+        width: var(--controlSize);
+        height: var(--controlSize);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .panel .panel-footer {
+        position: relative;
+        width: 100%;
+        padding: 0 var(--xSpacingFooter) var(--ySpacingFooter);
+    }
+    .footer{
+        display: block;
+    }
+    .panel .panel-cta-button {
+        cursor: pointer;
+        width: 100%;
+        color: #474747;
+        text-decoration: none;
+        text-align: center;
+        display: block;
+        background-color: #fff;
+        border: 1px solid #e2e2e2;
+        border-radius: 2px;
+        font-size: 16px;
+        font-weight: 500;
+        line-height: 18px;
+        padding: 10px;
+    }      
